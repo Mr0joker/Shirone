@@ -355,4 +355,7 @@ export const th: Translation = {
 	[Key.lightDarkMode]: "โหมดสว่าง/มืด",
 	[Key.resetToDefault]: "รีเซ็ตเป็นค่าเริ่มต้น",
 	[Key.goToAboutPage]: "ไปยังหน้าเกี่ยวกับ",
+	[Key.footerAllRightsReserved]: "สงวนลิขสิทธิ์",
+	[Key.footerPoweredBy]: "ขับเคลื่อนโดย",
+	[Key.footerVersion]: "เวอร์ชัน",
 };

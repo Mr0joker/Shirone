@@ -356,4 +356,7 @@ export const zh_TW: Translation = {
 	[Key.lightDarkMode]: "淺色/深色模式",
 	[Key.resetToDefault]: "恢復預設",
 	[Key.goToAboutPage]: "前往關於頁",
+	[Key.footerAllRightsReserved]: "保留所有權利。",
+	[Key.footerPoweredBy]: "技術支援",
+	[Key.footerVersion]: "版本",
 };

@@ -2,19 +2,19 @@
 published: 2026-07-30T14:20:00+08:00
 mood: material-symbols:desktop-windows-outline-rounded
 tags:
-  - life
-  - wallpaper
+  - 生活
+  - 壁纸
 images:
   - src: /images/moments/scenery/scene-1.webp
-    alt: Anime scenery wallpaper one
+    alt: 二次元风景壁纸一
   - src: /images/moments/scenery/scene-2.webp
-    alt: Anime scenery wallpaper two
+    alt: 二次元风景壁纸二
   - src: /images/moments/scenery/scene-3.webp
-    alt: Anime scenery wallpaper three
+    alt: 二次元风景壁纸三
   - src: /images/moments/scenery/scene-4.webp
-    alt: Anime scenery wallpaper four
+    alt: 二次元风景壁纸四
 ---
 
-Picked up a set of anime scenery wallpapers — mountains, sea, sky, each with its own palette.
+入手了一套二次元风景壁纸——山峦、大海、天空，每一张都有各自的色调。
 
-I rotate them as my desktop, one every few days. Cheaper joy than a new mousepad.
+每隔几天换一张当桌面壁纸。比换新鼠标垫还便宜的快乐。

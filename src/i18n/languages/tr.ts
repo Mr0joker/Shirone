@@ -371,4 +371,7 @@ export const tr: Translation = {
 	[Key.lightDarkMode]: "Açık/koyu mod",
 	[Key.resetToDefault]: "Varsayılana sıfırla",
 	[Key.goToAboutPage]: "Hakkında sayfasına git",
+	[Key.footerAllRightsReserved]: "Tüm hakları saklıdır.",
+	[Key.footerPoweredBy]: "Altyapı",
+	[Key.footerVersion]: "Sürüm",
 };

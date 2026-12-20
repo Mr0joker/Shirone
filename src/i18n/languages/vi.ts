@@ -370,4 +370,7 @@ export const vi: Translation = {
 	[Key.lightDarkMode]: "Chế độ sáng/tối",
 	[Key.resetToDefault]: "Đặt lại mặc định",
 	[Key.goToAboutPage]: "Đi đến trang giới thiệu",
+	[Key.footerAllRightsReserved]: "Bảo lưu mọi quyền.",
+	[Key.footerPoweredBy]: "Được hỗ trợ bởi",
+	[Key.footerVersion]: "Phiên bản",
 };

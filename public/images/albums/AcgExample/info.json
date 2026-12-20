@@ -1,9 +1,9 @@
 {
-  "title": "Some lovely pictures",
-  "description": "A local album scanned from this directory.",
+  "title": "一些可爱的图片",
+  "description": "从本目录扫描生成的本地相册。",
   "date": "2025-08-01",
-  "location": "Local archive",
-  "tags": ["local", "webp", "example"],
+  "location": "本地归档",
+  "tags": ["本地", "webp", "示例"],
   "layout": "masonry",
   "columns": 3,
   "hidden": false

@@ -367,4 +367,7 @@ export const ja: Translation = {
 	[Key.lightDarkMode]: "ライト/ダークモード",
 	[Key.resetToDefault]: "既定に戻す",
 	[Key.goToAboutPage]: "About ページへ",
+	[Key.footerAllRightsReserved]: "無断転載を禁じます。",
+	[Key.footerPoweredBy]: "技術提供",
+	[Key.footerVersion]: "バージョン",
 };

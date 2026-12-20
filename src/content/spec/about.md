@@ -1,26 +1,26 @@
-# About Shirone
+# 关于 Shirone
 
-Welcome to the demo site of **Shirone** (白音) — an expressive, anime-inspired blog theme built on the **Material 3 Expressive (M3E)** design system.
+欢迎来到 **Shirone**（白音）的演示站点——一款基于 **Material 3 Expressive (M3E)** 设计体系打造的、富有表现力的二次元风格博客主题。
 
 ::github{repo="LyraVoid/Shirone"}
 
-## ✦ Design & Philosophy
+## ✦ 设计与理念
 
-Shirone aims to combine the warmth of expressive anime aesthetics with the rigor of modern web engineering:
+Shirone 希望把富有表现力的二次元美学与严谨的现代 Web 工程结合起来：
 
-- **Dynamic Chromatic Spell**: Full dynamic HCT palette generation responding seamlessly to light/dark modes and user preferences with zero layout shifts.
-- **Seamless Shell Navigation**: Persistent application shell driven by Swup for continuous music playback, smooth page transitions, and preserved state.
-- **Rich Story Grimoire**: Markdown and MDX authoring with KaTeX math, Mermaid diagrams, interactive admonitions, expressive code blocks, and adaptive image galleries.
-- **Zero Extra Burden**: Optional integrations (comments, analytics, music widgets) load dynamically on demand — zero DOM footprint and zero bundle overhead when disabled.
+- **动态色彩魔法**：完整的 HCT 动态调色板生成，随明暗模式与用户偏好无缝变化，且不产生任何布局偏移。
+- **平滑外壳导航**：由 Swup 驱动的常驻应用外壳，实现音乐连续播放、平滑页面切换与状态保留。
+- **丰富故事魔典**：支持 Markdown 与 MDX 写作，内置 KaTeX 数学公式、Mermaid 图表、交互式提示容器、代码块与自适应图片画廊。
+- **零额外负担**：可选集成（评论、统计、音乐组件等）按需动态加载——关闭时零 DOM 占位、零打包体积开销。
 
-## ✦ Tech Stack
+## ✦ 技术栈
 
-- **Framework**: [Astro 7](https://astro.build/) & [Svelte 5](https://svelte.dev/) (Runes-driven islands)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) & [Stylus](https://stylus-lang.com/)
-- **Design Standard**: [Material 3 Expressive](https://m3.material.io/)
-- **Typography**: Outfit & Yozai (悠哉圆体) with automated build-time subsetting
-- **Search Engine**: [Pagefind](https://pagefind.app/) offline full-text search
+- **框架**：[Astro 7](https://astro.build/) 与 [Svelte 5](https://svelte.dev/)（Runes 驱动的岛屿组件）
+- **样式**：[Tailwind CSS 4](https://tailwindcss.com/) 与 [Stylus](https://stylus-lang.com/)
+- **设计规范**：[Material 3 Expressive](https://m3.material.io/)
+- **字体**：Outfit 与悠哉圆体（Yozai），构建期自动子集化
+- **搜索引擎**：[Pagefind](https://pagefind.app/) 离线全文搜索
 
-## ✦ Credits
+## ✦ 致谢
 
-- **Font**: [Yozai Font (悠哉字体)](https://github.com/lxgw/yozai-font) by [lxgw](https://github.com/lxgw)
+- **字体**：由 [lxgw](https://github.com/lxgw) 制作的 [悠哉字体（Yozai Font）](https://github.com/lxgw/yozai-font)

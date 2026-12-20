@@ -370,4 +370,7 @@ export const es: Translation = {
 	[Key.lightDarkMode]: "Modo claro/oscuro",
 	[Key.resetToDefault]: "Restablecer valores predeterminados",
 	[Key.goToAboutPage]: "Ir a la página Acerca de",
+	[Key.footerAllRightsReserved]: "Todos los derechos reservados.",
+	[Key.footerPoweredBy]: "Con la tecnología de",
+	[Key.footerVersion]: "Versión",
 };

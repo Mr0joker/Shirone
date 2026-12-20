@@ -9,13 +9,13 @@ export const projectsData: ProjectItem[] = [
 		key: "shirone",
 		title: "Shirone",
 		summary:
-			"An Astro blog theme shaped around an M3E component system, expressive content, and resilient client navigation.",
+			"围绕 M3E 组件体系、富有表现力的内容与稳定的客户端导航打造的 Astro 博客主题。",
 		category: "theme",
 		phase: "building",
 		technologies: ["Astro", "Svelte", "TypeScript", "Tailwind CSS"],
 		icon: "material-symbols:deployed-code-outline-rounded",
 		cover: "/assets/projects/shirone.webp",
-		coverAlt: "Shirone theme homepage preview",
+		coverAlt: "Shirone 主题首页预览",
 		featured: true,
 		repository: "https://github.com/LyraVoid/Shirone",
 		year: "2026",
@@ -23,7 +23,7 @@ export const projectsData: ProjectItem[] = [
 	{
 		key: "folkpatch",
 		title: "FolkPatch",
-		summary: "A kernel-level root solution for Android, built on APatch.",
+		summary: "基于 APatch 的安卓内核级 Root 方案。",
 		category: "android",
 		phase: "building",
 		technologies: ["Kotlin", "APatch", "Android"],
@@ -34,7 +34,7 @@ export const projectsData: ProjectItem[] = [
 		key: "kernelpatch",
 		title: "KernelPatch",
 		summary:
-			"A kernel patch framework that powers APatch-style root on Android by loading code into the running kernel.",
+			"通过向运行中的内核加载代码，为 APatch 风格的安卓 Root 提供支持的内核补丁框架。",
 		category: "android",
 		phase: "shipped",
 		technologies: ["C", "Linux Kernel", "Android"],

@@ -373,4 +373,7 @@ export const id: Translation = {
 	[Key.lightDarkMode]: "Mode terang/gelap",
 	[Key.resetToDefault]: "Atur ulang ke bawaan",
 	[Key.goToAboutPage]: "Buka halaman Tentang",
+	[Key.footerAllRightsReserved]: "Hak cipta dilindungi.",
+	[Key.footerPoweredBy]: "Didukung oleh",
+	[Key.footerVersion]: "Versi",
 };

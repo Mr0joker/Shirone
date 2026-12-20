@@ -368,4 +368,7 @@ export const en: Translation = {
 	[Key.lightDarkMode]: "Light/Dark Mode",
 	[Key.resetToDefault]: "Reset to Default",
 	[Key.goToAboutPage]: "Go to About Page",
+	[Key.footerAllRightsReserved]: "All Rights Reserved.",
+	[Key.footerPoweredBy]: "Powered by",
+	[Key.footerVersion]: "Version",
 };

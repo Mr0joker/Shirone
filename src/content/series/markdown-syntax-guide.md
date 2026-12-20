@@ -1,7 +1,7 @@
 ---
-title: Markdown Syntax Guide
+title: Markdown 语法指南
 status: completed
-defaultCategory: Guides
+defaultCategory: 指南
 ---
 
 A guided walk through Shirone's Markdown capabilities, from the plain syntax

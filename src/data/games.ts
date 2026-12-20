@@ -15,7 +15,7 @@ import type { GameItem } from "@/types/gamesConfig";
 export const gamesData: GameItem[] = [
 	{
 		id: "nte-neverness-to-everness",
-		name: "NTE: Neverness to Everness",
+		name: "异环 NTE",
 		developer: "Hotta Studio",
 		category: "open-world",
 		status: "playing",
@@ -25,15 +25,15 @@ export const gamesData: GameItem[] = [
 		hours: 86,
 		platform: "PC",
 		year: "2026",
-		tags: ["Open World", "Urban", "Supernatural"],
+		tags: ["开放世界", "都市", "超自然"],
 		description:
-			"A supernatural urban open-world RPG. As an anomaly-user who senses the “waves” of people and anomalies, you join E.T.D Squad Six and investigate the city's paranormal events.",
+			"超自然都市开放世界 RPG。作为能感知人类与异象之间「波」的异象调查员，加入 E.T.D 第六小队，调查城市中的超自然事件。",
 		link: "https://yh.wanmei.com/main.html",
 		featured: true,
 	},
 	{
 		id: "minecraft",
-		name: "Minecraft",
+		name: "我的世界",
 		developer: "Mojang Studios",
 		category: "sandbox",
 		status: "playing",
@@ -43,9 +43,9 @@ export const gamesData: GameItem[] = [
 		hours: 420,
 		platform: "PC",
 		year: "2011",
-		tags: ["Sandbox", "Survival", "Building"],
+		tags: ["沙盒", "生存", "建造"],
 		description:
-			"A blocky sandbox where you mine, craft and build across procedurally generated worlds. Survive the night, or just keep building — alone or with friends.",
+			"方块构成的沙盒世界，在程序生成的天地里挖矿、合成与建造。熬过夜晚，或者只是继续搭建——独自一人或与朋友同行。",
 		link: "https://www.minecraft.net/",
 	},
 ];
