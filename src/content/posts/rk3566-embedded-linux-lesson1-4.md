@@ -15,39 +15,39 @@ seriesOrder: 1
 
 开始前先摸清板子的底细（2026-12-21 确认）：
 
-| 项目 | 值 |
-|------|-----|
-| 开发板 | 立创泰山派 RK3566 Hub 版 |
-| 内核版本 | 4.19.232 (May 29 2024) |
-| 板卡型号 | lckfb tspi V10 Board |
-| 根文件系统 | Buildroot（非 Debian/Ubuntu） |
-| Shell | bash 完整版本 982KB + busybox ash |
-| 摄像头 | OV8858 自动对焦版（8MP, 4-lane MIPI） |
-| VCM 马达 | DW9714（i2c addr 0x0c） |
-| 摄像头 DT | ov5695@i2c4 addr 0x36（2-lanes split mode, dphy1） |
-| WiFi | wlan0 via wpa_supplicant + udhcpc |
-| eth0 | DMA 复位失败（待后续修复） |
-| 显示 | /dev/dri/card0, card1（无 weston/wayland） |
-| Rockit | ✅ /usr/lib/librockit.so 已装 |
-| rk_mpi_vi_test | ✅ /root/rk_mpi_vi_test 已编 |
-| GStreamer | ✅ gst-launch-1.0 + v4l2src |
-| v4l2-ctl / media-ctl | ✅ 可用 |
-| opencv / ffmpeg | ❌ 未加进 Buildroot |
+| 项目                   | 值                                                 |
+| -------------------- | ------------------------------------------------- |
+| 开发板                  | 立创泰山派 RK3566 Hub 版                                |
+| 内核版本                 | 4.19.232 (May 29 2024)                            |
+| 板卡型号                 | lckfb tspi V10 Board                              |
+| 根文件系统                | Buildroot（非 Debian/Ubuntu）                        |
+| Shell                | bash 完整版本 982KB + busybox ash                     |
+| 摄像头                  | OV8858 自动对焦版（8MP, 4-lane MIPI）                    |
+| VCM 马达               | DW9714（i2c addr 0x0c）                             |
+| 摄像头 DT               | ov5695\@i2c4 addr 0x36（2-lanes split mode, dphy1） |
+| WiFi                 | wlan0 via wpa\_supplicant + udhcpc                |
+| eth0                 | DMA 复位失败（待后续修复）                                   |
+| 显示                   | /dev/dri/card0, card1（无 weston/wayland）           |
+| Rockit               | ✅ /usr/lib/librockit.so 已装                        |
+| rk\_mpi\_vi\_test    | ✅ /root/rk\_mpi\_vi\_test 已编                      |
+| GStreamer            | ✅ gst-launch-1.0 + v4l2src                        |
+| v4l2-ctl / media-ctl | ✅ 可用                                              |
+| opencv / ffmpeg      | ❌ 未加进 Buildroot                                   |
 
 **Buildroot vs Debian 差异速查**（踩坑后整理，非常重要）：
 
-| 需要做什么 | Debian 命令 | Buildroot 命令 |
-|-----------|-------------|----------------|
-| 看架构 | `dpkg --print-architecture` | `uname -m` |
-| 包管理 | `apt-get` | 无！需重编 rootfs |
-| DHCP | `dhclient` | `udhcpc` |
-| WiFi | `nmcli` / `wpa_supplicant` | `wpa_supplicant` |
-| 配置持久化 | `/etc/network/interfaces` | 写 `/etc/init.d/rcS` |
-| 进程管理 | `systemctl` | `/etc/init.d/rcS` 脚本 |
-| 查找文件 | `find / -name xxx` | 一样 |
-| 替代 lsblk | — | `cat /proc/partitions` |
-| 替代 man | — | `-h` 参数或查 busybox 文档 |
-| locale | `locale-gen` | ❌ 没有，`export LANG=C.UTF-8` 无效 |
+| 需要做什么    | Debian 命令                   | Buildroot 命令                  |
+| -------- | --------------------------- | ----------------------------- |
+| 看架构      | `dpkg --print-architecture` | `uname -m`                    |
+| 包管理      | `apt-get`                   | 无！需重编 rootfs                  |
+| DHCP     | `dhclient`                  | `udhcpc`                      |
+| WiFi     | `nmcli` / `wpa_supplicant`  | `wpa_supplicant`              |
+| 配置持久化    | `/etc/network/interfaces`   | 写 `/etc/init.d/rcS`           |
+| 进程管理     | `systemctl`                 | `/etc/init.d/rcS` 脚本          |
+| 查找文件     | `find / -name xxx`          | 一样                            |
+| 替代 lsblk | —                           | `cat /proc/partitions`        |
+| 替代 man   | —                           | `-h` 参数或查 busybox 文档          |
+| locale   | `locale-gen`                | ❌ 没有，`export LANG=C.UTF-8` 无效 |
 
 ## 课程 1：开发板初识 + 环境搭建
 
@@ -127,7 +127,7 @@ cat /proc/device-tree/model | tr '\0' '\n'  # 板卡型号
 ### 完成内容
 
 1. **根目录探索**：理解 Buildroot 根文件系统布局
-2. **inode 软硬链接实验**：亲手做了 hard_link 和 soft_link
+2. **inode 软硬链接实验**：亲手做了 hard\_link 和 soft\_link
 3. **find / grep / sed / awk**：常用组合拳
 4. **备份 dtb**：为后续修改设备树做准备
 5. **创建学习目录**：`~/rk3566-learning/` 统一管理
@@ -280,24 +280,24 @@ rw-rw---- 1 root root 291 /etc/shadow
 
 ### 数字权限速记
 
-| 数字 | 二进制 | 权限 |
-|------|--------|------|
-| 0 | 000 | `---` |
-| 1 | 001 | `--x` |
-| 2 | 010 | `-w-` |
-| 3 | 011 | `-wx` |
-| 4 | 100 | `r--` |
-| 5 | 101 | `r-x` |
-| 6 | 110 | `rw-` |
-| 7 | 111 | `rwx` |
+| 数字 | 二进制 | 权限    |
+| -- | --- | ----- |
+| 0  | 000 | `---` |
+| 1  | 001 | `--x` |
+| 2  | 010 | `-w-` |
+| 3  | 011 | `-wx` |
+| 4  | 100 | `r--` |
+| 5  | 101 | `r-x` |
+| 6  | 110 | `rw-` |
+| 7  | 111 | `rwx` |
 
 ### 特殊权限
 
-| 位 | 数字 | 作用 | 例子 |
-|----|------|------|------|
-| SUID | 4xxx | 执行时以文件 owner 身份运行 | `passwd` 必须以 root 改 shadow |
-| SGID | 2xxx | 执行时以文件所属组运行，或新建文件继承组 | 共享目录 |
-| sticky | 1xxx | 目录内文件只能被创建者删除 | `/tmp` |
+| 位      | 数字   | 作用                   | 例子                         |
+| ------ | ---- | -------------------- | -------------------------- |
+| SUID   | 4xxx | 执行时以文件 owner 身份运行    | `passwd` 必须以 root 改 shadow |
+| SGID   | 2xxx | 执行时以文件所属组运行，或新建文件继承组 | 共享目录                       |
+| sticky | 1xxx | 目录内文件只能被创建者删除        | `/tmp`                     |
 
 ### 板子上实际观察
 
@@ -331,9 +331,9 @@ ls -la /usr/bin/passwd   # rwsr-xr-x = 4755
 ### 完成内容
 
 1. **hello.sh**：输出主机信息 ✅ 跑通
-2. **check_device.sh**：带参数检查设备是否存在 ✅ 跑通
-3. **sys_monitor.sh**：`while true` 循环监控（Ctrl+C 退出）✅ 写好
-4. **devices_list.sh**：bash 数组遍历设备类别 ✅ 跑通
+2. **check\_device.sh**：带参数检查设备是否存在 ✅ 跑通
+3. **sys\_monitor.sh**：`while true` 循环监控（Ctrl+C 退出）✅ 写好
+4. **devices\_list.sh**：bash 数组遍历设备类别 ✅ 跑通
 
 ### Buildroot Shell 特性（很重要！）
 
@@ -343,12 +343,12 @@ ls -la /usr/bin/passwd   # rwsr-xr-x = 4755
 /bin/ash → busybox   # 精简 ash
 ```
 
-| 特性 | bash | busybox ash | 备注 |
-|------|------|-------------|------|
-| 数组 `arr=()` | ✅ | ❌ | 脚本用 `#!/bin/bash` |
-| 大括号扩展 `{a,b}` | ✅ | ❌ | 直接写多行 |
-| `[[ ... ]]` | ✅ | ❌ | ash 用 `[ ... ]` |
-| `$RANDOM` | ✅ | ❌ | busybox 没有 |
+| 特性            | bash | busybox ash | 备注                |
+| ------------- | ---- | ----------- | ----------------- |
+| 数组 `arr=()`   | ✅    | ❌           | 脚本用 `#!/bin/bash` |
+| 大括号扩展 `{a,b}` | ✅    | ❌           | 直接写多行             |
+| `[[ ... ]]`   | ✅    | ❌           | ash 用 `[ ... ]`   |
+| `$RANDOM`     | ✅    | ❌           | busybox 没有        |
 
 **结论**：脚本开头统一写 `#!/bin/bash`，别用 `#!/bin/sh`！
 
@@ -365,7 +365,7 @@ echo "Time: $(date)"
 
 收获：`$(command)` 比反引号 `` `command` `` 更安全，推荐用前者。
 
-**脚本 2：check_device.sh**
+**脚本 2：check\_device.sh**
 
 ```bash
 #!/bin/bash
@@ -381,7 +381,7 @@ fi
 
 收获：参数传递、`$1` / `$0`、exit code。
 
-**脚本 3：sys_monitor.sh**
+**脚本 3：sys\_monitor.sh**
 
 ```bash
 #!/bin/bash
@@ -395,7 +395,7 @@ done
 
 收获：`${var:-default}` 默认值、while 循环、Ctrl+C 退出。
 
-**脚本 4：devices_list.sh**
+**脚本 4：devices\_list.sh**
 
 ```bash
 #!/bin/bash
@@ -462,7 +462,7 @@ crw-rw---- 1 root video 81, 0 Dec 21 08:45 /dev/video0
 
 ## 总结与后续计划
 
-四天下来，从点亮板子到能独立写 Shell 脚本，最大的体会是：**嵌入式开发的第一步不是写代码，而是把环境、文件系统和工具链摸透**。Buildroot 精简了太多东西，但也逼着我去理解 `/proc`、`/sys`、inode、权限位这些底层机制。
+一天下来，从点亮板子到能独立写 Shell 脚本，最大的体会是：**嵌入式开发的第一步不是写代码，而是把环境、文件系统和工具链摸透**。Buildroot 精简了太多东西，但也逼着我去理解 `/proc`、`/sys`、inode、权限位这些底层机制。
 
 接下来要处理的事情：
 
