@@ -70,13 +70,14 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		homeText: {
 			// 仅在首页 Banner 中显示，标题与副标题会上下居中排列。
 			enable: true,
-			title: "Shirone",
+			title: "Briar&joker",
 			subtitle: [
 				"没有什么特别的事，只要有你在就足够",
 				"即使现在，你依然是我的光",
 				"你呀，不知不觉间已经成了我的每一天",
 				"和你聊天，总觉得每天都会变得开心一点",
 				"今天是很普通的一天，不过也算是个不错的日子",
+				"爱你的事情说了千遍有回音",
 			],
 			typewriter: {
 				// 副标题逐字显示；关闭后直接显示完整副标题。

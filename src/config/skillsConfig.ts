@@ -17,19 +17,19 @@ export const skillsConfig: SkillsConfig = withUserConfig("skills", {
 	description: "$t:skillsBanner",
 	categories: [
 		{
-			key: "frontend",
-			label: "前端",
-			icon: "material-symbols:web-rounded",
+			key: "programming",
+			label: "编程语言",
+			icon: "material-symbols:code-rounded",
 		},
 		{
-			key: "backend",
-			label: "后端",
-			icon: "material-symbols:dns-rounded",
+			key: "os",
+			label: "操作系统",
+			icon: "material-symbols:terminal",
 		},
 		{
-			key: "tooling",
-			label: "工具链",
-			icon: "material-symbols:construction-rounded",
+			key: "embedded",
+			label: "嵌入式开发",
+			icon: "material-symbols:developer-board",
 		},
 	],
 	// disabledNames: [],

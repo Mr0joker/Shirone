@@ -56,18 +56,6 @@ export const LinkPresets: Record<string, NavBarLink> = {
 		icon: "material-symbols:auto-awesome-outline-rounded",
 		pageKey: "moments",
 	},
-	Anime: {
-		name: i18n(I18nKey.anime),
-		url: "/anime/",
-		icon: "material-symbols:live-tv-outline-rounded",
-		pageKey: "anime",
-	},
-	Compass: {
-		name: i18n(I18nKey.compass),
-		url: "/compass/",
-		icon: "material-symbols:explore-rounded",
-		pageKey: "compass",
-	},
 	Skills: {
 		name: i18n(I18nKey.skills),
 		url: "/skills/",
@@ -141,17 +129,15 @@ const defaultNavBarConfig: NavBarConfig = {
 	links: [
 		LinkPresets.Home,
 		LinkPresets.Archive,
-		LinkPresets.Friends,
 		LinkPresets.Moments,
-		LinkPresets.Anime,
-		LinkPresets.Compass,
+		LinkPresets.Projects,
 		LinkPresets.Albums,
+		LinkPresets.Timeline,
 		{
 			name: i18n(I18nKey.more),
 			icon: "material-symbols:apps-rounded",
 			children: [
-				LinkPresets.Timeline,
-				LinkPresets.Projects,
+				LinkPresets.Friends,
 				LinkPresets.Devices,
 				LinkPresets.Games,
 				LinkPresets.Skills,

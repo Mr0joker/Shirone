@@ -17,14 +17,9 @@ export const projectsConfig: ProjectsConfig = withUserConfig("projects", {
 	description: "$t:projectsBanner",
 	categories: [
 		{
-			key: "theme",
-			label: "主题",
-			icon: "material-symbols:palette-outline-rounded",
-		},
-		{
-			key: "android",
-			label: "安卓",
-			icon: "material-symbols:android-rounded",
+			key: "embedded",
+			label: "嵌入式",
+			icon: "material-symbols:developer-board-outline-rounded",
 		},
 	],
 	// disabledKeys: [],
