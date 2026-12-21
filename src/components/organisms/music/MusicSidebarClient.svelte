@@ -134,12 +134,38 @@ onMount(() => {
 	let unsubscribe = () => {};
 	let active = true;
 	let viewportObserver: IntersectionObserver | null = null;
+	const gestureEvents = ["pointerdown", "keydown", "touchstart"] as const;
+	let gestureCleanup: (() => void) | null = null;
+	const armGestureResume = () => {
+		if (gestureCleanup || !active) return;
+		const resume = () => {
+			gestureCleanup?.();
+			gestureCleanup = null;
+			void runtime?.play();
+		};
+		for (const event of gestureEvents) {
+			window.addEventListener(event, resume, { once: true, passive: true });
+		}
+		gestureCleanup = () => {
+			for (const event of gestureEvents) {
+				window.removeEventListener(event, resume);
+			}
+		};
+	};
 	void import("@utils/music").then(({ getMusicRuntime }) => {
 		if (!active) return;
 		runtime = getMusicRuntime(options);
 		unsubscribe = runtime.subscribe((next) => {
 			snapshot = next;
 		});
+		// 进入页面自动播放：若浏览器禁止无交互播放，则等待首次用户操作后自动续播。
+		if (options.autoplay) {
+			void runtime.play().then(() => {
+				if (active && runtime?.getSnapshot().error === "autoplay-blocked") {
+					armGestureResume();
+				}
+			});
+		}
 		// preload: "metadata" —— 组件进入视口时预取歌单元数据（仅元信息，不预取音频）。
 		// 未配置/配置 "none" 时保持按需：等用户播放或展开播放列表才请求。
 		if (
@@ -168,6 +194,8 @@ onMount(() => {
 		active = false;
 		viewportObserver?.disconnect();
 		viewportObserver = null;
+		gestureCleanup?.();
+		gestureCleanup = null;
 		unsubscribe();
 	};
 });

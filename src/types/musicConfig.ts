@@ -67,6 +67,8 @@ export interface MusicConfig {
 	readonly defaultVolume: number;
 	/** 初始播放模式 */
 	readonly defaultMode: PlaybackMode;
+	/** 进入页面后是否尝试自动播放（被浏览器拦截时会在首次交互后自动开始） */
+	readonly autoplay?: boolean;
 }
 
 export interface MusicSnapshot {
