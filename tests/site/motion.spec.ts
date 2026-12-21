@@ -289,12 +289,12 @@ test.describe("sidebar pages filter (swup sync)", () => {
 		});
 	}
 
-	async function statsTagIconHasInlinePath(
+	async function statsRowIconHasInlinePath(
 		page: import("@playwright/test").Page,
 	) {
 		return page.evaluate(() => {
 			const row = [...document.querySelectorAll(".m3-site-stats__row")].find(
-				(element) => element.textContent?.includes("Tags"),
+				(element) => element.textContent?.includes("Posts"),
 			);
 			const icon = row?.querySelector("svg");
 			return !!icon?.querySelector("path");
@@ -359,10 +359,10 @@ test.describe("sidebar pages filter (swup sync)", () => {
 		await clickLink(page, '#top-row a[href="/"]');
 		await waitCurrentPage(page, "home");
 		await waitStatsHidden(page, false);
-		expect(await statsTagIconHasInlinePath(page)).toBe(true);
+		expect(await statsRowIconHasInlinePath(page)).toBe(true);
 	});
 
-	test("stats tag icon remains self-contained after post to archive navigation", async ({
+	test("stats row icon remains self-contained after post to archive navigation", async ({
 		page,
 	}) => {
 		await page.goto("/posts/guide/", { waitUntil: "networkidle" });
@@ -371,7 +371,7 @@ test.describe("sidebar pages filter (swup sync)", () => {
 		await clickLink(page, '#top-row a[href="/archive/"]');
 		await waitCurrentPage(page, "archive");
 		await waitStatsHidden(page, false);
-		expect(await statsTagIconHasInlinePath(page)).toBe(true);
+		expect(await statsRowIconHasInlinePath(page)).toBe(true);
 	});
 
 	test("rapid navigation keeps only the final page widgets visible", async ({

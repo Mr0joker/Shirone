@@ -51,16 +51,6 @@ const rows = [
 				},
 			]
 		: []),
-	{
-		icon: "material-symbols:folder-outline-rounded",
-		label: i18n(I18nKey.categories),
-		value: fmt(stats.categories),
-	},
-	{
-		icon: "material-symbols:tag-rounded",
-		label: i18n(I18nKey.tags),
-		value: fmt(stats.tags),
-	},
 	// 系列功能关闭时不产出统计行（零额外负担）
 	...(seriesConfig.enable
 		? [
@@ -72,14 +62,10 @@ const rows = [
 			]
 		: []),
 	{
-		icon: "material-symbols:edit-note-outline-rounded",
-		label: i18n(I18nKey.statsWords),
-		value: fmt(stats.words),
-	},
-	{
 		icon: "material-symbols:calendar-month-outline-rounded",
 		label: i18n(I18nKey.statsDays),
 		value: fmt(stats.days),
+		days: true,
 	},
 	{
 		icon: "material-symbols:update-rounded",
@@ -100,6 +86,7 @@ const rows = [
 				<span
 					class="m3-site-stats__value"
 					data-last-update={row.relative ? "" : undefined}
+					data-days-since={row.days ? (stats.startedAt ?? "") : undefined}
 					>{row.value}</span
 				>
 			</li>
@@ -158,5 +145,24 @@ const rows = [
 		if (diffDays <= 0) el.textContent = todayText;
 		else if (diffDays === 1) el.textContent = yesterdayText;
 		else el.textContent = daysAgoText.replace("{days}", String(diffDays));
+	})();
+</script>
+
+<script is:inline define:vars={{ startedAtISO: stats.startedAt }}>
+	// 运行天数按本地日界实时计算：无需重新构建，每天零点自动 +1；
+	// 未配置起始日或脚本禁用时保留 SSR 数值
+	(() => {
+		const el = document.querySelector("[data-days-since]");
+		if (!el || !startedAtISO) return;
+		const DAY_MS = 86_400_000;
+		const dayStart = (d) =>
+			new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+		const days = Math.max(
+			0,
+			Math.round(
+				(dayStart(new Date()) - dayStart(new Date(startedAtISO))) / DAY_MS,
+			),
+		);
+		el.textContent = days.toLocaleString("en-US");
 	})();
 </script>

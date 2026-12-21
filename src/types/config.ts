@@ -105,6 +105,9 @@ export type SiteConfig = {
 	/** IANA time zone used to interpret precise content timestamps. */
 	timeZone: string;
 
+	/** 运行天数起始日（YYYY-MM-DD）；未配置时回退为最早一篇文章的发布日 */
+	siteStartDate?: string;
+
 	themeColor: {
 		hue: number;
 		fixed: boolean;

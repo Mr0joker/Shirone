@@ -10,7 +10,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://shirone.mysqil.com/",
+	site: "https://112091.xyz/",
 	base: "/",
 	title: "欢迎光临",
 	subtitle: "佳程的blog",
@@ -30,6 +30,8 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	// IANA time zone for precise post and moment timestamps. It is independent of lang.
 	timeZone: "Asia/Shanghai",
+	// 运行天数起始日（YYYY-MM-DD），首页统计的天数每天自动 +1；未配置时以最早文章发布日为准
+	siteStartDate: "2026-12-20",
 	themeColor: {
 		hue: 315, // Default hue 0-360. 站点设计默认粉紫（偏二次元）；262 紫 / 345 粉 也可选
 		fixed: false, // Hide the theme color picker for visitors
@@ -72,6 +74,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 			enable: true,
 			title: "Briar&joker",
 			subtitle: [
+				"不知不觉，已经走了这么长的路",
 				"没有什么特别的事，只要有你在就足够",
 				"即使现在，你依然是我的光",
 				"你呀，不知不觉间已经成了我的每一天",
