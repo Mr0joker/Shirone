@@ -23,7 +23,7 @@ export const timelineData: TimelineItem[] = [
 	},
 	{
 		title: "Gap Year：考研备考与嵌入式自主实践",
-		date: "2026.09 – 2027.07",
+		date: "2025.08 – 2026.11",
 		category: "life",
 		subtitle: "全职备考 + 技术沉淀",
 		description:
