@@ -6,6 +6,22 @@ import type { TimelineItem } from "@/types/timelineConfig";
 
 export const timelineData: TimelineItem[] = [
 	{
+		title: "使用 AI Agent 开发微信小程序",
+		date: "2026.12.23",
+		category: "project",
+		subtitle: "TRAE + miniapp-builder（Taro 4 / React）",
+		description:
+			"基于 TRAE 与 miniapp-builder 插件，使用 AI Agent 从零完成一款初中数学智能组卷微信小程序，覆盖需求拆解、项目骨架、题库生成、手动调序状态机、CI 上传体验版等环节，一天内迭代 18 个版本。",
+		highlights: [
+			"完成选题、排版、导出 Word 三页完整流程",
+			"复现并解决游客 AppID、IPv6 白名单、WXSS 通配符等平台特有问题",
+			"沉淀出「拆小需求 + 人工验证 + 平台限制先摸底」的 Agent 协作经验",
+		],
+		tags: ["AI Agent", "Taro", "微信小程序", "React"],
+		icon: "material-symbols:smart-toy-rounded",
+		featured: true,
+	},
+	{
 		title: "参加 2027 年全国硕士研究生招生考试",
 		date: "2026.12",
 		category: "education",
