@@ -11,21 +11,24 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 	bio: "那些天空忘记说出口的话，雨都替它记得。",
 	links: [
 		{
-			name: "X",
-			icon: "fa7-brands:x-twitter", // Visit https://icones.js.org/ for icon codes
-			// You will need to install the corresponding icon set if it's not already included
-			// `pnpm add @iconify-json/<icon-set-name>`
-			url: "https://x.com",
+			name: "QQ",
+			icon: "fa7-brands:qq",
+			url: "https://qm.qq.com/cgi-bin/qm/qr?k=1607817491",
 		},
 		{
-			name: "Steam",
-			icon: "fa7-brands:steam",
-			url: "https://store.steampowered.com",
+			name: "微信",
+			icon: "fa7-brands:weixin",
+			url: "https://weixin.qq.com",
 		},
 		{
 			name: "GitHub",
 			icon: "fa7-brands:github",
-			url: "https://github.com/LyraVoid/Shirone",
+			url: "https://github.com/Mr0joker",
+		},
+		{
+			name: "CSDN",
+			icon: "fa7-brands:link",
+			url: "https://blog.csdn.net",
 		},
 	],
 });

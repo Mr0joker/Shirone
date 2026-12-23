@@ -63,7 +63,7 @@ export const musicConfig: MusicConfig = withUserConfig("music", {
 	// ],
 	defaultVolume: 0.7,
 	defaultMode: "sequence",
-	autoplay: true,
+	autoplay: false,
 });
 
 export interface ResolvedMusicOptions {
